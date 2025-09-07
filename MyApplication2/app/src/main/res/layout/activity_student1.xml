@@ -1,0 +1,1336 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#f7f7f7">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:gravity="center">
+
+        <!-- Question 1 -->
+        <TextView
+            android:id="@+id/question1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1. I struggle to recognize letters or match letters to sounds.
+   எழுத்துக்களை அடையாளம் காணவோ அல்லது ஒலிகளுடன் எழுத்துகளை பொருத்தவோ சிரமப்படுகிறேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 2 -->
+        <TextView
+            android:id="@+id/question2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2. I often read words incorrectly or mispronounce them.
+   நான் அடிக்கடி வார்த்தைகளை தவறாகப் படிக்கிறேன் அல்லது தவறாக உச்சரிக்கிறேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 3 -->
+        <TextView
+            android:id="@+id/question3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="3. I skip words or lines when reading aloud.
+   சத்தமாக வாசிக்கும் போது வார்த்தைகளையோ வரிகளையோ தவிர்த்து விடுகிறேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+
+
+        <!-- Question 4 -->
+        <TextView
+            android:id="@+id/question4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="4. I take much longer to finish reading tasks than my classmates.
+   எனது வகுப்பு தோழர்களை விட நான் பணிகளை முடிக்க அதிக நேரம் எடுத்துக்கொள்கிறேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 5 -->
+        <TextView
+            android:id="@+id/question5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="5. I find it hard to understand or remember what I read.
+   நான் படித்ததைப் புரிந்துகொள்வது அல்லது நினைவில் கொள்வது கடினம்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 6 -->
+        <TextView
+            android:id="@+id/question6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="6. I struggle to sound out words I don’t know.
+   எனக்குத் தெரியாத வார்த்தைகளை ஒலிக்க நான் சிரமப்படுகிறேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup6"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 7 -->
+        <TextView
+            android:id="@+id/question7"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="7. I avoid reading activities or feel frustrated when I have to read.
+   நான் வாசிப்பு நடவடிக்கைகளைத் தவிர்க்கிறேன் அல்லது படிக்க வேண்டியிருக்கும் போது விரக்தி அடைகிறேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup7"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 8 -->
+        <TextView
+            android:id="@+id/question8"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="8. I miss small words like 'the' or 'and' or mix up letters like 'b' and 'd'.
+   'the' அல்லது 'and' போன்ற சிறிய சொற்களை நான் தவறவிட்டேன் அல்லது 'b' மற்றும் 'd' போன்ற எழுத்துக்களை மாற்றுகிறேன். "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup8"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 9 -->
+        <TextView
+            android:id="@+id/question9"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="9. I have trouble following written instructions.
+   எழுதப்பட்ட வழிமுறைகளைப் பின்பற்றுவதில் சிக்கல் உள்ளது."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup9"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 10 -->
+        <TextView
+            android:id="@+id/question10"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="10. I often spell words wrong when writing.
+    எழுதும் போது நான் அடிக்கடி வார்த்தைகளை தவறாக எழுதுவேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup10"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 11 -->
+        <TextView
+            android:id="@+id/question11"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="11. I find it hard to write neatly or form letters correctly.
+    நேர்த்தியாக எழுதுவது அல்லது எழுத்துக்களை சரியாக எழுதுவது எனக்கு கடினமாக இருக்கிறது."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup11"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 12 -->
+        <TextView
+            android:id="@+id/question12"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="12. I sometimes write letters or numbers backward (e.g., '3' as 'E').
+        நான் சில நேரங்களில் எழுத்துகள் அல்லது எண்களை பின்னோக்கி எழுதுகிறேன் (எ.கா., '3' 'E' ஆக)."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup12"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 13 -->
+        <TextView
+            android:id="@+id/question13"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="13. I struggle to keep my writing within the lines or spaces on paper.
+    எனது எழுத்தை காகிதத்தில் உள்ள கோடுகளுக்குள் அல்லது இடைவெளிகளுக்குள் வைத்திருக்க நான் போராடுகிறேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup13"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 14 -->
+        <TextView
+            android:id="@+id/question14"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="14. My hand hurts or feels uncomfortable when I write.
+    நான் எழுதும்போது என் கை வலிக்கிறது அல்லது சங்கடமாக இருக்கிறது."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup14"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 15 -->
+        <TextView
+            android:id="@+id/question15"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="15. I avoid writing tasks or copying text when I can.
+    முடிந்த போதெல்லாம் எழுதும் பணியைத் தவிர்க்கிறேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup15"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 16 -->
+        <TextView
+            android:id="@+id/question16"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="16. My written work is often much shorter than it’s supposed to be.
+    எனது எழுதப்பட்ட வேலை பெரும்பாலும் இருக்க வேண்டியதை விட மிகக் குறைவாக இருக்கும்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup16"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 17 -->
+        <TextView
+            android:id="@+id/question17"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="17. I have trouble spelling even simple or familiar words.
+    எளிமையான அல்லது பழக்கமான வார்த்தைகளைக் கூட உச்சரிப்பதில் சிக்கல் உள்ளது. "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup17"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 18 -->
+        <TextView
+            android:id="@+id/question18"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="18. I find it hard to organize my thoughts into sentences or paragraphs.
+    எனது எண்ணங்களை வாக்கியங்கள் அல்லது பத்திகளாக ஒழுங்கமைப்பது எனக்கு கடினமாக உள்ளது."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup18"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 19 -->
+        <TextView
+            android:id="@+id/question19"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="19. I write very slowly compared to others.
+    மற்றவர்களுடன் ஒப்பிடும்போது மிக மெதுவாக எழுதுகிறேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup19"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 20 -->
+        <TextView
+            android:id="@+id/question20"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="20. I sometimes forget to write words or letters in my sentences.
+    சில சமயங்களில் என் வாக்கியங்களில் வார்த்தைகள் அல்லது எழுத்துக்களை எழுத மறந்து விடுகிறேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup20"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 21 -->
+        <TextView
+            android:id="@+id/question21"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="21. I struggle to understand basic math concepts like addition or subtraction.
+    கூட்டல் அல்லது கழித்தல் போன்ற அடிப்படைக் கணிதக் கருத்துகளைப் புரிந்துகொள்ள நான் சிரமப்படுகிறேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup21"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 22 -->
+        <TextView
+            android:id="@+id/question22"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="22. I have trouble recognizing or writing numbers correctly.
+    எண்களை சரியாக அடையாளம் கண்டுகொள்வதில் அல்லது எழுதுவதில் சிக்கல் உள்ளது."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup22"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 23 -->
+        <TextView
+            android:id="@+id/question23"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="23. I mix up numbers when reading or solving problems (e.g., 16 and 61).
+    படிக்கும்போது அல்லது சிக்கல்களைத் தீர்க்கும்போது எண்களைக் கலக்கிறேன் (எ.கா., 16 மற்றும் 61)."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup23"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 24 -->
+        <TextView
+            android:id="@+id/question24"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="24. I take much longer to solve math problems than my classmates.
+    எனது வகுப்பு தோழர்களை விட கணித பிரச்சனைகளை தீர்க்க நான் அதிக நேரம் எடுத்துக்கொள்கிறேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup24"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 25 -->
+        <TextView
+            android:id="@+id/question25"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="25. I have trouble counting or understanding the order of numbers.
+    எண் வரிசையை எண்ணுவதில் அல்லது புரிந்து கொள்வதில் சிக்கல் உள்ளது."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup25"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 26 -->
+        <TextView
+            android:id="@+id/question26"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="26. I avoid doing calculations or solving problems whenever I can.
+    என்னால் முடிந்த போதெல்லாம் கணக்கீடுகள் செய்வதையோ சிக்கல்களைத் தீர்ப்பதையோ தவிர்க்கிறேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup26"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 27 -->
+        <TextView
+            android:id="@+id/question27"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="27. I often forget math facts like multiplication tables.
+    Multiplication போன்ற கணித உண்மைகளை நான் அடிக்கடி மறந்து விடுகிறேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup27"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 28 -->
+        <TextView
+            android:id="@+id/question28"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="28. I find it hard to understand word problems in math.
+    கணிதத்தில் வார்த்தை சிக்கல்களைப் புரிந்துகொள்வது கடினம்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup28"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 29 -->
+        <TextView
+            android:id="@+id/question29"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="29. I struggle to recognize patterns or sequences in numbers.
+    எண்களில் உள்ள வடிவங்கள் அல்லது வரிசைகளை அடையாளம் காண நான் சிரமப்படுகிறேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup29"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 30 -->
+        <TextView
+            android:id="@+id/question30"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="30. I feel frustrated or anxious when solving math problems.
+    கணித பிரச்சனைகளை தீர்க்கும் போது நான் விரக்தியாக அல்லது கவலையாக உணருகிறேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup30"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+
+
+        <!-- Add similar questions for 2 to 30 with different IDs -->
+
+
+
+        <!-- Submit Button -->
+        <Button
+            android:id="@+id/submitButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Submit"
+            android:textSize="18sp"
+            android:background="#4CAF50"
+            android:textColor="#ffffff"
+            android:layout_marginTop="16dp"/>
+
+        <!-- Total Score Display -->
+        <TextView
+            android:id="@+id/resultTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Result will be displayed here"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:layout_marginTop="20dp"
+            android:gravity="center"
+            />
+    </LinearLayout>
+</ScrollView>

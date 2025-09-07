@@ -1,0 +1,1334 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#f7f7f7">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:gravity="center">
+
+        <!-- Question 1 -->
+        <TextView
+            android:id="@+id/question1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1. The student struggles to recognize letters or match them to their corresponding sounds.
+மாணவர் எழுத்துக்களை அடையாளம் காணவோ அல்லது ஒலிகளுடன் எழுத்துகளை பொருத்தவோ சிரமப்படுகிறார்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 2 -->
+        <TextView
+            android:id="@+id/question2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2. The student frequently misreads or mispronounces words.
+அவர் அடிக்கடி வார்த்தைகளை தவறாகப் படிக்கிறார் அல்லது தவறாக உச்சரிக்கிறார்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 3 -->
+        <TextView
+            android:id="@+id/question3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="3. The student skips words or lines when reading aloud.
+சத்தமாக வாசிக்கும் போது, மாணவர் வார்த்தைகளையோ வரிகளையோ தவிர்த்து விடுகிறார்"
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+
+
+        <!-- Question 4 -->
+        <TextView
+            android:id="@+id/question4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="4. The student takes significantly longer to complete reading tasks compared to peers.
+வகுப்பு தோழர்களை விட அவர் பணிகளை முடிக்க அதிக நேரம் எடுத்துக் கொள்கிறார்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 5 -->
+        <TextView
+            android:id="@+id/question5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="5. The student has difficulty understanding or remembering what they have read.
+அவர் படித்ததைப் புரிந்துகொள்வதும் அல்லது நினைவில் கொள்வதும் கடினமாக இருக்கிறது."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 6 -->
+        <TextView
+            android:id="@+id/question6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="6. The student struggles to sound out unfamiliar words.
+அவர் புதிதாக அறிமுகமாகும் வார்த்தைகளை ஒலிக்க சிரமப்படுகிறார்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup6"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 7 -->
+        <TextView
+            android:id="@+id/question7"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="7. The student avoids reading activities or becomes visibly frustrated when asked to read.
+வாசிப்பு நடவடிக்கைகளை மாணவர் தவிர்க்கிறார் அல்லது படிக்க வேண்டிய நேரத்தில் விரக்தி அடைகிறார்.."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup7"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 8 -->
+        <TextView
+            android:id="@+id/question8"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="8. The student often misses small words (e.g., 'the''and') or reverses letters (e.g., 'b' and 'd').
+        'the' அல்லது 'and' போன்ற சிறிய சொற்களை தவறவிடுகிறார் அல்லது 'b' மற்றும் 'd' போன்ற எழுத்துக்களை மாற்றுகிறார்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup8"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 9 -->
+        <TextView
+            android:id="@+id/question9"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="9. The student has trouble following written instructions.
+எழுதப்பட்ட வழிமுறைகளைப் பின்பற்றுவதில் அவர் சிரமப்படுகிறார்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup9"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 10 -->
+        <TextView
+            android:id="@+id/question10"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="10. The student struggles to spell words correctly in writing.
+எழுதும் போது அவர் அடிக்கடி வார்த்தைகளை தவறாக எழுதுகிறார்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup10"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 11 -->
+        <TextView
+            android:id="@+id/question11"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="11. The student has difficulty forming letters or writing neatly.
+நேர்த்தியாக எழுதுவது அல்லது எழுத்துக்களை சரியாக எழுதுவது அவருக்கு கடினமாக இருக்கிறது."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup11"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 12 -->
+        <TextView
+            android:id="@+id/question12"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="12. The student frequently writes letters or numbers backward (e.g., 'b' as 'd' or '9' as '6').
+        சில சமயங்களில் அவர் எழுத்துகள் அல்லது எண்களை பின்னோக்கி எழுதுகிறார் (எ.கா., '3''E' ஆக)."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup12"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 13 -->
+        <TextView
+            android:id="@+id/question13"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="13. The student struggles to stay within the lines or spaces on paper while writing.
+அவரது எழுத்தை காகிதத்தில் உள்ள கோடுகளுக்குள் அல்லது இடைவெளிகளுக்குள் வைத்திருக்க அவர் போராடுகிறார்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup13"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 14 -->
+        <TextView
+            android:id="@+id/question14"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="14. The student complains of hand pain or discomfort during writing tasks.
+எழுதும் போது அவரது கை வலிக்கிறது அல்லது சங்கடமாக உள்ளது"
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup14"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 15 -->
+        <TextView
+            android:id="@+id/question15"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="15. The student avoids tasks that involve writing or copying text.
+இயன்ற அளவில், அவர் எழுதும் பணிகளை தவிர்க்க முயற்சி செய்கிறார்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup15"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 16 -->
+        <TextView
+            android:id="@+id/question16"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="16. The student’s written work is often much shorter than expected.
+அவரது எழுதப்பட்ட வேலை பெரும்பாலும் இருக்க வேண்டியதை விட மிகக் குறைவாக இருக்கும். "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup16"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 17 -->
+        <TextView
+            android:id="@+id/question17"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="17. The student has poor spelling, even for common or familiar words.
+எளிமையான அல்லது பழக்கமான வார்த்தைகளைக் கூட அவர் உச்சரிப்பதில் சிரமப்படுகிறார். "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup17"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 18 -->
+        <TextView
+            android:id="@+id/question18"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="18. The student struggles to organize their thoughts into coherent sentences or paragraphs.
+அவரது எண்ணங்களை வாக்கியங்கள் அல்லது பத்திகளாக ஒழுங்கமைப்பது கடினமாக இருக்கிறது."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup18"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 19 -->
+        <TextView
+            android:id="@+id/question19"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="19. The student writes much more slowly than their peers.
+வகுப்பு தோழர்களுடன் ஒப்பிடும்போது அவர் மிகவும் மெதுவாக எழுதுகிறார்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup19"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 20 -->
+        <TextView
+            android:id="@+id/question20"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="20. The student frequently omits words or letters when writing sentences.
+சில நேரங்களில் அவர் வாக்கியங்களில் இருந்து வார்த்தைகள் அல்லது எழுத்துக்களை தவறவிடுகிறார்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup20"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 21 -->
+        <TextView
+            android:id="@+id/question21"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="21. The student struggles to understand basic math concepts, such as addition and subtraction.
+கூட்டல் அல்லது கழித்தல் போன்ற அடிப்படைக் கணிதக் கருத்துகளைப் புரிந்துகொள்வதில் அவர் சிரமப்படுகிறார்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup21"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 22 -->
+        <TextView
+            android:id="@+id/question22"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="22. The student has difficulty recognizing or writing numbers correctly.
+எண்களை சரியாக அடையாளம் கண்டுகொள்வதிலும் எழுதுவதிலும் அவர் சிக்கலை அனுபவிக்கிறார்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup22"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 23 -->
+        <TextView
+            android:id="@+id/question23"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="23. The student mixes up numbers when reading or solving problems (e.g., reads '16' as '61').
+        படிக்கும்போது அல்லது சிக்கல்களைத் தீர்க்கும்போது எண்களை அவர் கலக்குகிறார் (எ.கா., 16 மற்றும் 61)."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup23"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 24 -->
+        <TextView
+            android:id="@+id/question24"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="24.The student takes much longer than peers to complete math problems.
+வகுப்பு தோழர்களை விட கணிதப் பிரச்சனைகளை தீர்க்க அவர் அதிக நேரம் எடுத்துக் கொள்கிறார்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup24"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 25 -->
+        <TextView
+            android:id="@+id/question25"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="25. The student struggles with counting or understanding the order of numbers.
+எண் வரிசையை எண்ணுவதிலும் புரிந்துகொள்வதிலும் அவர் சிரமப்படுகிறார்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup25"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 26 -->
+        <TextView
+            android:id="@+id/question26"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="26. The student avoids tasks involving calculations or problem-solving.
+கணக்கீடுகள் செய்வதையோ சிக்கல்களைத் தீர்ப்பதையோ அவர் தவிர்க்க முயற்சி செய்கிறார்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup26"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 27 -->
+        <TextView
+            android:id="@+id/question27"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="27. The student frequently forgets math facts, such as multiplication tables.
+Multiplication போன்ற அடிப்படைக் கணித உண்மைகளை அவர் அடிக்கடி மறந்து விடுகிறார்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup27"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 28 -->
+        <TextView
+            android:id="@+id/question28"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="28. The student has difficulty understanding word problems in math.
+கணிதத்தில் வார்த்தை சிக்கல்களைப் புரிந்து கொள்வதில் அவர் சிரமப்படுகிறார்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup28"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 29 -->
+        <TextView
+            android:id="@+id/question29"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="29. The student struggles to recognize patterns or sequences in numbers.
+எண்களில் உள்ள வடிவங்கள் அல்லது வரிசைகளை அடையாளம் காண அவர் சிரமப்படுகிறார்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup29"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 30 -->
+        <TextView
+            android:id="@+id/question30"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="30.  The student becomes frustrated or anxious when asked to solve math problems.
+கணித பிரச்சனைகளைத் தீர்க்கும் போது அவர் விரக்தியாக அல்லது கவலையாக உணர்கிறார்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup30"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+            <RadioButton
+                android:id="@+id/radioRarely1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RARELY(அரிதாக)"/>
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+
+
+        <!-- Add similar questions for 2 to 30 with different IDs -->
+
+
+
+        <!-- Submit Button -->
+        <Button
+            android:id="@+id/submitButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Submit"
+            android:textSize="18sp"
+            android:background="#4CAF50"
+            android:textColor="#ffffff"
+            android:layout_marginTop="16dp"/>
+
+        <!-- Total Score Display -->
+        <TextView
+            android:id="@+id/totalScore"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total Score: 0"
+            android:textSize="20sp"
+            android:textColor="#333333"
+            android:layout_marginTop="16dp"/>
+    </LinearLayout>
+</ScrollView>

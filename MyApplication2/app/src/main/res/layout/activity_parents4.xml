@@ -1,0 +1,1351 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#f7f7f7">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:gravity="center">
+
+        <!-- Question 1 -->
+        <TextView
+            android:id="@+id/question1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1. My child loses their temper easily.
+   என் குழந்தை எளிதில் கோபப்படுவதாக நான் உணருகிறேன்.
+  "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioStronglydisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly disagree (சிறிதும் ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radiodisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="disagree(ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radioNeutral1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neutral (நடுநிலை)"/>
+            <RadioButton
+                android:id="@+id/radioAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Agree (ஒப்புக்கொள்கிறேன்)"/>
+            <RadioButton
+                android:id="@+id/radioStronglyAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly Agree (முற்றிலும் ஒப்புக்கொள்கிறேன்)"/>
+        </RadioGroup>
+
+        <!-- Question 2 -->
+        <TextView
+            android:id="@+id/question2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2. My child gets angry quickly, even over small things.
+   சிறிய விஷயங்களுக்கே என் குழந்தை சீக்கிரம் கோபமாக மாறிவிடும்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioStronglydisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly disagree (சிறிதும் ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radiodisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="disagree (ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radioNeutral1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neutral (நடுநிலை)"/>
+            <RadioButton
+                android:id="@+id/radioAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Agree (ஒப்புக்கொள்கிறேன்)"/>
+            <RadioButton
+                android:id="@+id/radioStronglyAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly Agree (முற்றிலும் ஒப்புக்கொள்கிறேன்)"/>
+        </RadioGroup>
+
+        <!-- Question 3 -->
+        <TextView
+            android:id="@+id/question3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="3. My child often seems annoyed or irritated by others.
+   என் குழந்தை அடிக்கடி பிறரால் எரிச்சலடைகிறது.
+"
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioStronglydisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly disagree (சிறிதும் ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radiodisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="disagree (ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radioNeutral1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neutral (நடுநிலை)"/>
+            <RadioButton
+                android:id="@+id/radioAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Agree (ஒப்புக்கொள்கிறேன்)"/>
+            <RadioButton
+                android:id="@+id/radioStronglyAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly Agree (முற்றிலும் ஒப்புக்கொள்கிறேன்)"/>
+        </RadioGroup>
+
+
+        <!-- Question 4 -->
+        <TextView
+            android:id="@+id/question4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="4. My child feels frustrated easily when things don’t go as planned.
+   விஷயங்கள் திட்டமிட்டபடி நடக்காதபோது என் குழந்தை விரக்தியடைகிறது.
+ "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioStronglydisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly disagree (சிறிதும் ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radiodisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="disagree (ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radioNeutral1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neutral (நடுநிலை)"/>
+            <RadioButton
+                android:id="@+id/radioAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Agree (ஒப்புக்கொள்கிறேன்)"/>
+            <RadioButton
+                android:id="@+id/radioStronglyAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly Agree (முற்றிலும் ஒப்புக்கொள்கிறேன்)"/>
+        </RadioGroup>
+
+        <!-- Question 5 -->
+        <TextView
+            android:id="@+id/question5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="5. My child gets angry for reasons that are hard to understand.
+   என் குழந்தை காரணமின்றி கோபப்படுவதாக நான் கவனிக்கிறேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioStronglydisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly disagree (சிறிதும் ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radiodisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="disagree (ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radioNeutral1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neutral (நடுநிலை)"/>
+            <RadioButton
+                android:id="@+id/radioAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Agree (ஒப்புக்கொள்கிறேன்)"/>
+            <RadioButton
+                android:id="@+id/radioStronglyAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly Agree (முற்றிலும் ஒப்புக்கொள்கிறேன்)"/>
+        </RadioGroup>
+
+        <!-- Question 6 -->
+        <TextView
+            android:id="@+id/question6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="6. My child often seems resentful or bitter about things.
+   என் குழந்தை அடிக்கடி விஷயங்களைப் பற்றி வெறுப்பாக அல்லது கசப்பாக உணருகிறது."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup6"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioStronglydisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly disagree (சிறிதும் ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radiodisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="disagree (ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radioNeutral1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neutral (நடுநிலை)"/>
+            <RadioButton
+                android:id="@+id/radioAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Agree (ஒப்புக்கொள்கிறேன்)"/>
+            <RadioButton
+                android:id="@+id/radioStronglyAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly Agree (முற்றிலும் ஒப்புக்கொள்கிறேன்)"/>
+        </RadioGroup>
+
+        <!-- Question 7 -->
+        <TextView
+            android:id="@+id/question7"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="7. My child argues or complains when things don’t go their way.
+   விஷயங்கள் என் குழந்தையின் விருப்பப்படி நடக்காதபோது, அது வாதிடவோ அல்லது முணுமுணுக்கவோ செய்யும்.
+
+ "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup7"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioStronglydisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly disagree (சிறிதும் ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radiodisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="disagree (ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radioNeutral1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neutral (நடுநிலை)"/>
+            <RadioButton
+                android:id="@+id/radioAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Agree (ஒப்புக்கொள்கிறேன்)"/>
+            <RadioButton
+                android:id="@+id/radioStronglyAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly Agree (முற்றிலும் ஒப்புக்கொள்கிறேன்)"/>
+        </RadioGroup>
+
+        <!-- Question 8 -->
+        <TextView
+            android:id="@+id/question8"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="8. My child argues with adults or people in charge.
+   என் குழந்தை பெரியவர்களுடன் அல்லது பொறுப்பானவர்களுடன் வாதிடுகிறது.
+
+ "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup8"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioStronglydisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly disagree (சிறிதும் ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radiodisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="disagree (ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radioNeutral1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neutral (நடுநிலை)"/>
+            <RadioButton
+                android:id="@+id/radioAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Agree (ஒப்புக்கொள்கிறேன்)"/>
+            <RadioButton
+                android:id="@+id/radioStronglyAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly Agree (முற்றிலும் ஒப்புக்கொள்கிறேன்)"/>
+        </RadioGroup>
+
+        <!-- Question 9 -->
+        <TextView
+            android:id="@+id/question9"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="9. My child dislikes following directions or rules.
+   வழிமுறைகள் அல்லது விதிகளைப் பின்பற்றுவதை என் குழந்தை விரும்புவதில்லை.
+
+
+"
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup9"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioStronglydisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly disagree (சிறிதும் ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radiodisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="disagree (ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radioNeutral1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neutral (நடுநிலை)"/>
+            <RadioButton
+                android:id="@+id/radioAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Agree (ஒப்புக்கொள்கிறேன்)"/>
+            <RadioButton
+                android:id="@+id/radioStronglyAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly Agree (முற்றிலும் ஒப்புக்கொள்கிறேன்)"/>
+        </RadioGroup>
+
+        <!-- Question 10 -->
+        <TextView
+            android:id="@+id/question10"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="10. My child refuses to do what they are told, even when asked nicely.
+    நாகரீகமாகக் கேட்டாலும், என் குழந்தை சொன்னதைச் செய்ய மறுக்கிறது.
+ "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup10"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioStronglydisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly disagree (சிறிதும் ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radiodisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="disagree (ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radioNeutral1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neutral (நடுநிலை)"/>
+            <RadioButton
+                android:id="@+id/radioAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Agree (ஒப்புக்கொள்கிறேன்)"/>
+            <RadioButton
+                android:id="@+id/radioStronglyAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly Agree (முற்றிலும் ஒப்புக்கொள்கிறேன்)"/>
+        </RadioGroup>
+
+        <!-- Question 11 -->
+        <TextView
+            android:id="@+id/question11"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="11. My child talks back or argues when corrected.
+    யாராவது என் குழந்தையைத் திருத்தும்போது அது வாதிடத் தொடங்குகிறது.
+ "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup11"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioStronglydisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly disagree (சிறிதும் ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radiodisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="disagree (ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radioNeutral1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neutral (நடுநிலை)"/>
+            <RadioButton
+                android:id="@+id/radioAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Agree (ஒப்புக்கொள்கிறேன்)"/>
+            <RadioButton
+                android:id="@+id/radioStronglyAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly Agree (முற்றிலும் ஒப்புக்கொள்கிறேன்)"/>
+        </RadioGroup>
+
+        <!-- Question 12 -->
+        <TextView
+            android:id="@+id/question12"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="12. My child does things to annoy or bother others on purpose.
+    என் குழந்தை மற்றவர்களைத் தொந்தரவு செய்ய வேண்டுமென்றே செய்கிறது. "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup12"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioStronglydisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly disagree (சிறிதும் ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radiodisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="disagree (ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radioNeutral1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neutral (நடுநிலை)"/>
+            <RadioButton
+                android:id="@+id/radioAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Agree (ஒப்புக்கொள்கிறேன்)"/>
+            <RadioButton
+                android:id="@+id/radioStronglyAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly Agree (முற்றிலும் ஒப்புக்கொள்கிறேன்)"/>
+        </RadioGroup>
+
+        <!-- Question 13 -->
+        <TextView
+            android:id="@+id/question13"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="13. My child blames others when something goes wrong, even if it’s their fault.
+    ஏதாவது தவறு நடந்தால், அது அதின் தவறு என்றாலும் மற்றவர்களைக் குறை கூறும்.  "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup13"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioStronglydisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly disagree (சிறிதும் ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radiodisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="disagree (ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radioNeutral1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neutral (நடுநிலை)"/>
+            <RadioButton
+                android:id="@+id/radioAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Agree (ஒப்புக்கொள்கிறேன்)"/>
+            <RadioButton
+                android:id="@+id/radioStronglyAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly Agree (முற்றிலும் ஒப்புக்கொள்கிறேன்)"/>
+        </RadioGroup>
+
+        <!-- Question 14 -->
+        <TextView
+            android:id="@+id/question14"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="14. My child avoids taking responsibility for their actions.
+    என் குழந்தை அதன் செயல்களுக்கு பொறுப்பேற்க விரும்புவதில்லை."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup14"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioStronglydisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly disagree (சிறிதும் ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radiodisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="disagree (ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radioNeutral1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neutral (நடுநிலை)"/>
+            <RadioButton
+                android:id="@+id/radioAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Agree (ஒப்புக்கொள்கிறேன்)"/>
+            <RadioButton
+                android:id="@+id/radioStronglyAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly Agree (முற்றிலும் ஒப்புக்கொள்கிறேன்)"/>
+        </RadioGroup>
+
+        <!-- Question 15 -->
+        <TextView
+            android:id="@+id/question15"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="15. My child ignores instructions from adults, even when they know they shouldn’t.
+    பெரியவர்கள் சொல்வதை என் குழந்தை புறக்கணிக்கிறது, அது தவறானது என்று தெரிந்தாலும். "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup15"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioStronglydisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly disagree (சிறிதும் ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radiodisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="disagree (ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radioNeutral1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neutral (நடுநிலை)"/>
+            <RadioButton
+                android:id="@+id/radioAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Agree (ஒப்புக்கொள்கிறேன்)"/>
+            <RadioButton
+                android:id="@+id/radioStronglyAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly Agree (முற்றிலும் ஒப்புக்கொள்கிறேன்)"/>
+        </RadioGroup>
+
+        <!-- Question 16 -->
+        <TextView
+            android:id="@+id/question16"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="16. My child interrupts or cuts off conversations when they are upset.
+    என் குழந்தை வருத்தமாக இருந்தால், மற்றவர்களுடன் உரையாடலை குறுக்கிடவோ அல்லது துண்டிக்கவோ செய்கிறது.   "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup16"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioStronglydisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly disagree (சிறிதும் ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radiodisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="disagree (ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radioNeutral1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neutral (நடுநிலை)"/>
+            <RadioButton
+                android:id="@+id/radioAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Agree (ஒப்புக்கொள்கிறேன்)"/>
+            <RadioButton
+                android:id="@+id/radioStronglyAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly Agree (முற்றிலும் ஒப்புக்கொள்கிறேன்)"/>
+        </RadioGroup>
+
+        <!-- Question 17 -->
+        <TextView
+            android:id="@+id/question17"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="17. My child argues or disagrees with their friends a lot.
+    என் குழந்தை தனது நண்பர்களுடன் அடிக்கடி முரண்படுகிறது."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup17"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioStronglydisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly disagree (சிறிதும் ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radiodisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="disagree (ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radioNeutral1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neutral (நடுநிலை)"/>
+            <RadioButton
+                android:id="@+id/radioAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Agree (ஒப்புக்கொள்கிறேன்)"/>
+            <RadioButton
+                android:id="@+id/radioStronglyAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly Agree (முற்றிலும் ஒப்புக்கொள்கிறேன்)"/>
+        </RadioGroup>
+
+        <!-- Question 18 -->
+        <TextView
+            android:id="@+id/question18"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="18. My child seems to want to get back at people when they upset them.
+    யாராவது என் குழந்தையை காயப்படுத்தினால், அது பழிவாங்க வேண்டும் போல உணர்கிறது.
+"
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup18"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioStronglydisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly disagree (சிறிதும் ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radiodisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="disagree (ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radioNeutral1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neutral (நடுநிலை)"/>
+            <RadioButton
+                android:id="@+id/radioAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Agree (ஒப்புக்கொள்கிறேன்)"/>
+            <RadioButton
+                android:id="@+id/radioStronglyAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly Agree (முற்றிலும் ஒப்புக்கொள்கிறேன்)"/>
+        </RadioGroup>
+
+        <!-- Question 19 -->
+        <TextView
+            android:id="@+id/question19"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="19. My child tries to get revenge when they feel wronged.
+    என் குழந்தை அநியாயமாக உணரும்போது பழிவாங்க முயற்சிக்கிறது.
+  "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup19"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioStronglydisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly disagree (சிறிதும் ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radiodisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="disagree (ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radioNeutral1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neutral (நடுநிலை)"/>
+            <RadioButton
+                android:id="@+id/radioAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Agree (ஒப்புக்கொள்கிறேன்)"/>
+            <RadioButton
+                android:id="@+id/radioStronglyAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly Agree (முற்றிலும் ஒப்புக்கொள்கிறேன்)"/>
+        </RadioGroup>
+
+        <!-- Question 20 -->
+        <TextView
+            android:id="@+id/question20"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="20. My child reacts quickly to retaliate when they feel hurt or insulted.
+    என் குழந்தை புண்படுத்தப்படும்போது அல்லது அவமானப்படுத்தப்படும்போது பதிலடி கொடுக்க விரைவாக செயல்படுகிறது.
+ "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup20"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioStronglydisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly disagree (சிறிதும் ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radiodisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="disagree (ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radioNeutral1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neutral (நடுநிலை)"/>
+            <RadioButton
+                android:id="@+id/radioAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Agree (ஒப்புக்கொள்கிறேன்)"/>
+            <RadioButton
+                android:id="@+id/radioStronglyAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly Agree (முற்றிலும் ஒப்புக்கொள்கிறேன்)"/>
+        </RadioGroup>
+
+        <!-- Question 21 -->
+        <TextView
+            android:id="@+id/question21"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="21. My child holds grudges and doesn’t forget when someone upsets them.
+    என் குழந்தை ஒருவரால் காயப்படுத்தப்பட்டால், அதை மறக்காமல் வெறுப்புடன் இருக்கும்.
+ "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup21"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioStronglydisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly disagree (சிறிதும் ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radiodisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="disagree (ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radioNeutral1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neutral (நடுநிலை)"/>
+            <RadioButton
+                android:id="@+id/radioAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Agree (ஒப்புக்கொள்கிறேன்)"/>
+            <RadioButton
+                android:id="@+id/radioStronglyAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly Agree (முற்றிலும் ஒப்புக்கொள்கிறேன்)"/>
+        </RadioGroup>
+
+        <!-- Question 22 -->
+        <TextView
+            android:id="@+id/question22"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="22. My child does things to make others feel bad if they are upset.
+    மற்றவர்கள் என் குழந்தையை வருத்தப்படுத்தியிருந்தால், அவர்கள் மோசமாக உணரும்படி அது செயல்படும்.
+ "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup22"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioStronglydisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly disagree (சிறிதும் ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radiodisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="disagree (ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radioNeutral1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neutral (நடுநிலை)"/>
+            <RadioButton
+                android:id="@+id/radioAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Agree (ஒப்புக்கொள்கிறேன்)"/>
+            <RadioButton
+                android:id="@+id/radioStronglyAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly Agree (முற்றிலும் ஒப்புக்கொள்கிறேன்)"/>
+        </RadioGroup>
+
+        <!-- Question 23 -->
+        <TextView
+            android:id="@+id/question23"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="23. My child often disrupts activities at school or home.
+    என் குழந்தை பள்ளியிலோ வீட்டிலோ அடிக்கடி செயல்பாடுகளுக்கு இடையூறு விளைவிக்கிறது.
+  "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup23"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioStronglydisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly disagree (சிறிதும் ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radiodisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="disagree (ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radioNeutral1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neutral (நடுநிலை)"/>
+            <RadioButton
+                android:id="@+id/radioAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Agree (ஒப்புக்கொள்கிறேன்)"/>
+            <RadioButton
+                android:id="@+id/radioStronglyAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly Agree (முற்றிலும் ஒப்புக்கொள்கிறேன்)"/>
+        </RadioGroup>
+
+        <!-- Question 24 -->
+        <TextView
+            android:id="@+id/question24"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="24. My child has frequent outbursts of anger or frustration.
+    என் குழந்தைக்கு அடிக்கடி கோபம் அல்லது விரக்தி ஏற்படுகிறது.
+"
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup24"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioStronglydisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly disagree (சிறிதும் ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radiodisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="disagree (ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radioNeutral1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neutral (நடுநிலை)"/>
+            <RadioButton
+                android:id="@+id/radioAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Agree (ஒப்புக்கொள்கிறேன்)"/>
+            <RadioButton
+                android:id="@+id/radioStronglyAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly Agree (முற்றிலும் ஒப்புக்கொள்கிறேன்)"/>
+        </RadioGroup>
+
+        <!-- Question 25 -->
+        <TextView
+            android:id="@+id/question25"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="25. My child finds it hard to control themselves in social situations.
+    சமூக சூழ்நிலைகளில் என் குழந்தையை கட்டுப்படுத்துவது கடினமாக உள்ளது.
+"
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup25"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioStronglydisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly disagree (சிறிதும் ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radiodisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="disagree (ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radioNeutral1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neutral (நடுநிலை)"/>
+            <RadioButton
+                android:id="@+id/radioAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Agree (ஒப்புக்கொள்கிறேன்)"/>
+            <RadioButton
+                android:id="@+id/radioStronglyAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly Agree (முற்றிலும் ஒப்புக்கொள்கிறேன்)"/>
+        </RadioGroup>
+
+        <!-- Question 26 -->
+        <TextView
+            android:id="@+id/question26"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="26. My child resists cooperating with others in group activities.
+    குழு நடவடிக்கைகளில் மற்றவர்களுடன் ஒத்துழைப்பது என் குழந்தை விரும்புவதில்லை."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup26"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioStronglydisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly disagree (சிறிதும் ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radiodisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="disagree (ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radioNeutral1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neutral (நடுநிலை)"/>
+            <RadioButton
+                android:id="@+id/radioAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Agree (ஒப்புக்கொள்கிறேன்)"/>
+            <RadioButton
+                android:id="@+id/radioStronglyAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly Agree (முற்றிலும் ஒப்புக்கொள்கிறேன்)"/>
+        </RadioGroup>
+
+        <!-- Question 27 -->
+        <TextView
+            android:id="@+id/question27"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="27. My child provokes others to get a reaction.
+    என் குழந்தை சில சமயங்களில் பிறரைத் தூண்டி எதிர்வினையாற்றச் செய்கிறது.
+"
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup27"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioStronglydisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly disagree (சிறிதும் ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radiodisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="disagree (ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radioNeutral1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neutral (நடுநிலை)"/>
+            <RadioButton
+                android:id="@+id/radioAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Agree (ஒப்புக்கொள்கிறேன்)"/>
+            <RadioButton
+                android:id="@+id/radioStronglyAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly Agree (முற்றிலும் ஒப்புக்கொள்கிறேன்)"/>
+        </RadioGroup>
+
+        <!-- Question 28 -->
+        <TextView
+            android:id="@+id/question28"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="28. My child has trouble working as part of a team.
+    ஒரு குழுவின் ஒரு பகுதியாக பணியாற்றுவதில் என் குழந்தைக்கு சிக்கல் உள்ளது.
+ "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup28"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioStronglydisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly disagree (சிறிதும் ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radiodisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="disagree (ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radioNeutral1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neutral (நடுநிலை)"/>
+            <RadioButton
+                android:id="@+id/radioAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Agree (ஒப்புக்கொள்கிறேன்)"/>
+            <RadioButton
+                android:id="@+id/radioStronglyAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly Agree (முற்றிலும் ஒப்புக்கொள்கிறேன்)"/>
+        </RadioGroup>
+
+        <!-- Question 29 -->
+        <TextView
+            android:id="@+id/question29"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="29. My child makes sarcastic or rude comments to people.
+    என் குழந்தை மக்களிடம் கேலியான அல்லது முரட்டுத்தனமான கருத்துக்களை வெளியிடுகிறது. "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup29"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioStronglydisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly disagree (சிறிதும் ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radiodisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="disagree (ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radioNeutral1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neutral (நடுநிலை)"/>
+            <RadioButton
+                android:id="@+id/radioAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Agree (ஒப்புக்கொள்கிறேன்)"/>
+            <RadioButton
+                android:id="@+id/radioStronglyAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly Agree (முற்றிலும் ஒப்புக்கொள்கிறேன்)"/>
+        </RadioGroup>
+
+        <!-- Question 30 -->
+        <TextView
+            android:id="@+id/question30"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="30. My child often tests the limits set by adults or rules.
+    பெரியவர்கள் அமைத்த வரம்புகளை என் குழந்தை அடிக்கடி சோதிக்கிறது."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup30"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioStronglydisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly disagree (சிறிதும் ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radiodisagree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="disagree (ஒப்புக்கொள்ளவில்லை)"/>
+            <RadioButton
+                android:id="@+id/radioNeutral1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Neutral (நடுநிலை)"/>
+            <RadioButton
+                android:id="@+id/radioAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Agree (ஒப்புக்கொள்கிறேன்)"/>
+            <RadioButton
+                android:id="@+id/radioStronglyAgree1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Strongly Agree (முற்றிலும் ஒப்புக்கொள்கிறேன்)"/>
+        </RadioGroup>
+
+
+
+        <!-- Submit Button -->
+        <Button
+            android:id="@+id/submitButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Submit"
+            android:textSize="18sp"
+            android:background="#4CAF50"
+            android:textColor="#ffffff"
+            android:layout_marginTop="16dp"/>
+
+        <!-- Total Score Display -->
+        <TextView
+            android:id="@+id/totalScore"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total Score: 0"
+            android:textSize="20sp"
+            android:textColor="#333333"
+            android:layout_marginTop="16dp"/>
+    </LinearLayout>
+</ScrollView>

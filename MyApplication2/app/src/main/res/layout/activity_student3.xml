@@ -1,0 +1,1449 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="8dp">
+
+        <!-- Question 1 -->
+        <TextView
+            android:id="@+id/question1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1. I'm harsh to others
+   நான் மற்றவர்களிடம் கடுமையாக நடந்துகொள்கிறேன். "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 2 -->
+        <TextView
+            android:id="@+id/question2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2. I tell lies
+   நான் பொய் சொல்வேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 3 -->
+        <TextView
+            android:id="@+id/question3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="3. I follow school rules
+   பள்ளியில் விதிமுறைகளை கடைபிடிக்கிறேன். "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+
+
+        <!-- Question 4 -->
+        <TextView
+            android:id="@+id/question4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="4. I violate the law
+   நான் சட்டத்தை மீறுகிறேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 5 -->
+        <TextView
+            android:id="@+id/question5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="5. I get along with the police
+   நான் போலீசுடன் பழகுகிறேன்  "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 6 -->
+        <TextView
+            android:id="@+id/question6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="6. I don’t get along with others
+   நான் மற்றவர்களுடன் பழகுவதில்லை."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup6"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 7 -->
+        <TextView
+            android:id="@+id/question7"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="7. I would try to return someone's wallet if I saw them lose it
+   யாரேனும் தங்கள் பணப்பையை தொலைத்திருப்பதை நான் கண்டால், அதை அவர்களுக்குத் திரும்பக் கொடுக்க முயற்சிப்பேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup7"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 8 -->
+        <TextView
+            android:id="@+id/question8"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="8. I get into arguments
+   நான் சண்டை போடுவேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup8"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 9 -->
+        <TextView
+            android:id="@+id/question9"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="9. I feel guilty about cheating in class
+   நான் பள்ளியில் ஏமாற்றினால் நான் மோசமாக உணருகிறேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup9"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 10 -->
+        <TextView
+            android:id="@+id/question10"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="10. I worry that I might hurt someone when I'm upset
+    நான் கோபப்படும்போது யாரையாவது காயப்படுத்திவிடுவேன் என்று நான் கவலைப்படுகிறேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup10"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 11 -->
+        <TextView
+            android:id="@+id/question11"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="11. I feel awful about breaking the law
+    நான் சட்டவிரோதமாக ஏதாவது செய்தால் மோசமாக உணர்கிறேன்"
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup11"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 12 -->
+        <TextView
+            android:id="@+id/question12"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="12. I tease animals
+    நான் விலங்குகளை தொந்தரவு செய்கிறேன்"
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup12"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 13 -->
+        <TextView
+            android:id="@+id/question13"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="13. People treat me fairly
+    மற்றவர்கள் என்னை நியாயமாக நடத்துகிறார்கள்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup13"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 14 -->
+        <TextView
+            android:id="@+id/question14"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="14. I want to exact revenge on those who harm me
+    யாராவது என்னிடம் தவறு செய்தால், நான் அவர்களுக்கும் அதையே செய்ய முயற்சிக்கிறேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup14"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 15 -->
+        <TextView
+            android:id="@+id/question15"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="15. My parents have faith in me
+    என் பெற்றோர் என்னை நம்புகிறார்கள்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup15"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 16 -->
+        <TextView
+            android:id="@+id/question16"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="16. I get angry easily
+    நான் எளிதாக கோபப்படுவேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup16"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 17 -->
+        <TextView
+            android:id="@+id/question17"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="17. If I get mad, I take it out on something or someone
+    எனக்கு கோபம் வந்தால் அதை யாரிடமாவது காட்டுவேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup17"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 18 -->
+        <TextView
+            android:id="@+id/question18"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="18. People do things to make me mad
+    மக்கள் என்னைக் கோபப்படுத்துவதற்காகச் செய்கிறார்கள்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup18"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 19 -->
+        <TextView
+            android:id="@+id/question19"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="19. I am kind to others
+    நான் மற்றவர்களிடம் அன்பாக இருக்கிறேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup19"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 20 -->
+        <TextView
+            android:id="@+id/question20"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="20. I tell the truth
+    நான் உண்மையைப் பேசுவேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup20"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 21 -->
+        <TextView
+            android:id="@+id/question21"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="21. I get into problems at school
+    நான் பள்ளியில் சிக்கலில் சிக்குகிறேன். "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup21"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 22 -->
+        <TextView
+            android:id="@+id/question22"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="22. I follow the rules
+    நான் சட்டத்திற்குக் கீழ்ப்படிகிறேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup22"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+
+        <!-- Question 23-->
+        <TextView
+            android:id="@+id/question23"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="23. The cops treat me unfairly
+    போலீசார் என்னிடம் அநியாயமாக நடந்து கொள்கின்றனர்.  "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup23"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 24 -->
+        <TextView
+            android:id="@+id/question24"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="24. If I'm having fun, I'll stay out all night
+    நான் வேடிக்கையாக இருந்தால், இரவு முழுவதும் வெளியில் இருப்பேன்.  "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup24"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 25 -->
+        <TextView
+            android:id="@+id/question25"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="25. I would steal something I liked if I could
+    எனக்குப் பிடித்த ஒன்றைத் திருட வாய்ப்பு கிடைத்தால் அதைச் செய்வேன். "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup25"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 26 -->
+        <TextView
+            android:id="@+id/question26"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="26. People want to fight with me
+    மற்றவர்கள் என்னிடம் சண்டையிட முயற்சி செய்கிறார்கள். "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup26"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 27 -->
+        <TextView
+            android:id="@+id/question27"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="27. It's okay to cheat in school
+    பள்ளியில் ஏமாற்றுவது சரிதான். "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup27"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 28 -->
+        <TextView
+            android:id="@+id/question28"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="28. I use drugs
+    நான் போதை பொருட்களை பயன்படுத்துகிறேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup28"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 29 -->
+        <TextView
+            android:id="@+id/question29"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="29. I worry about breaking the law
+    நான் சட்டத்தை மீறினால் கவலைப்படுகிறேன்.   "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup29"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Question 30 -->
+        <TextView
+            android:id="@+id/question30"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="30. I treat animals with kindness
+    நான் விலங்குகளிடம் அன்பாக இருக்கிறேன். "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup30"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/question31"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="31. People treat me unfairly
+    மக்கள் எனக்கு அநியாயம் செய்கிறார்கள். "
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup31"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+
+        <TextView
+            android:id="@+id/question32"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="32. I usually get over my anger
+    எனக்கு கோபம் வந்தால் நான் அதைக் கடந்து விடுவேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup32"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+
+        <TextView
+            android:id="@+id/question33"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="33. I feel like people don't trust me
+    மக்கள் என்னை நம்பவில்லை என நினைக்கிறேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup33"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+
+
+
+        <TextView
+            android:id="@+id/question34"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="34. It takes a lot to get me upset
+    நான் எளிதில் கோபப்பட மாட்டேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup34"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+
+
+
+        <TextView
+            android:id="@+id/question35"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="35. I break things when I'm angry
+    கோபம் வரும்போது பொருட்களை உடைத்து விடுவேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup35"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+
+
+
+
+        <TextView
+            android:id="@+id/question36"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="36. I make people angry
+    நான் மக்களை கோபப்படுத்துகிறேன்."
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup36"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton
+                android:id="@+id/radioNever1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NEVER(ஒருபோதும் இல்லை)"/>
+
+            <RadioButton
+                android:id="@+id/radioSometimes1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOMETIMES(சில நேரங்களில்)"/>
+            <RadioButton
+                android:id="@+id/radioOften1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OFTEN(அடிக்கடி)"/>
+            <RadioButton
+                android:id="@+id/radioAlways1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALWAYS(எப்போதும்)"/>
+        </RadioGroup>
+
+        <!-- Repeat for other questions until Question 30 -->
+
+        <!-- Submit Button -->
+        <Button
+            android:id="@+id/submitButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Submit" />
+
+        <TextView
+            android:id="@+id/resultTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Result will be displayed here"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:layout_marginTop="20dp"
+            android:gravity="center"
+            />
+
+
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.myapplication">
+
+    <!-- Internet Permission for network operations -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyApplication"
+        tools:targetApi="31">
+
+        <!-- SplashActivity declaration -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- MainActivity declaration -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+        </activity>
+
+        <!-- BlankActivity declaration -->
+        <activity
+            android:name=".BlankActivity"
+            android:exported="true">
+        </activity>
+
+        <!-- Inventory Activities -->
+        <activity
+            android:name=".Inventory1Activity"
+            android:exported="true">
+        </activity>
+        <activity
+            android:name=".Inventory2Activity"
+            android:exported="true">
+        </activity>
+        <activity
+            android:name=".Inventory3Activity"
+            android:exported="true">
+        </activity>
+        <activity
+            android:name=".Inventory4Activity"
+            android:exported="true">
+        </activity>
+
+        <!-- Activities for Inventory1 options -->
+        <activity
+            android:name=".Student1Activity"
+            android:exported="true">
+        </activity>
+        <activity
+            android:name=".Parents1Activity"
+            android:exported="true">
+        </activity>
+        <activity
+            android:name=".Teacher1Activity"
+            android:exported="true">
+        </activity>
+
+        <!-- Activities for Inventory2 options -->
+        <activity
+            android:name=".Student2Activity"
+            android:exported="true">
+        </activity>
+        <activity
+            android:name=".Parents2Activity"
+            android:exported="true">
+        </activity>
+        <activity
+            android:name=".Teacher2Activity"
+            android:exported="true">
+        </activity>
+
+        <!-- Activities for Inventory3 options -->
+        <activity
+            android:name=".Student3Activity"
+            android:exported="true">
+        </activity>
+        <activity
+            android:name=".Parents3Activity"
+            android:exported="true">
+        </activity>
+        <activity
+            android:name=".Teacher3Activity"
+            android:exported="true">
+        </activity>
+
+        <!-- Activities for Inventory4 options -->
+        <activity
+            android:name=".Student4Activity"
+            android:exported="true">
+        </activity>
+        <activity
+            android:name=".Parents4Activity"
+            android:exported="true">
+        </activity>
+        <activity
+            android:name=".Teacher4Activity"
+            android:exported="true">
+        </activity>
+        <activity android:name=".LoginActivity" />
+        <activity android:name=".RegisterActivity" />
+
+
+
+    </application>
+
+</manifest>
